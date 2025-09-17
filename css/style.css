@@ -1,0 +1,207 @@
+.cls3 {
+  color: red;
+}
+.para3 {
+  color: blue;
+}
+
+.text_style {
+  font-size: 40px;
+  color: green;
+}
+#format {
+  color: blue;
+}
+
+#section1 {
+  background-color: rgb(90, 77, 77);
+}
+#section1 h1 {
+  color: white;
+}
+#section1 h4 {
+  color: yellowgreen;
+}
+#section1 h2,
+h3 {
+  color: pink;
+}
+#section1 .style {
+  color: red;
+  background-color: rgb(226, 128, 226);
+}
+.style1 {
+  font-family: Georgia, serif;
+  font-size: 40px;
+}
+.div6 {
+  background-color: rgb(156, 85, 85);
+  color: white;
+}
+.clr {
+  background-color: yellow;
+  color: blue;
+}
+.clr1 {
+  background-color: orange;
+}
+
+/* CSS for pseudo class and pseudo elements */
+.cls_pseudo {
+  background-color: lightblue;
+}
+.lk1:hover {
+  color: green;
+  background-color: lightgrey;
+}
+.link:hover {
+  color: hotpink;
+  background-color: lightgrey;
+}
+input {
+  padding: 10px;
+  width: 150px;
+  font-size: 1rem;
+}
+input:hover {
+  background-color: greenyellow;
+}
+input:focus {
+  background-color: burlywood;
+  width: 250px;
+}
+.para_9::first-letter {
+  color: palegreen;
+  font-size: 3.5rem;
+}
+.para_9::first-line {
+  color: red;
+}
+.para_9::before {
+  content: "SHAIFUL ";
+}
+.para_9::after {
+  content: "ISLAM EMON.";
+}
+::selection {
+  background-color: green;
+  color: yellow;
+}
+
+/* CSS for Navbar */
+
+.nav {
+  background-color: #639e63;
+  width: 500px;
+  height: 80px;
+  margin: 0 auto;
+}
+.nav ul li {
+  list-style-type: none;
+  margin: 20px;
+  float: left;
+}
+.nav ul li a {
+  text-decoration: none;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+}
+.nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* CSS for Gradient box */
+.gradient {
+  margin-bottom: 10px;
+  height: 250px;
+  width: 100%;
+  background-image: linear-gradient(to right, orange, blue, red, pink);
+}
+.gradient1 {
+  height: 250px;
+  width: 100%;
+  background-image: radial-gradient(circle, orange, blue, red, pink);
+}
+
+/* CSS for float Properties */
+.para11 {
+  background-color: green;
+  float: left;
+}
+.para12 {
+  background-color: orange;
+  float: right;
+}
+.para13 {
+  clear: both;
+  background-color: pink;
+}
+
+/* CSS for box sizing */
+.div15 {
+  background-color: green;
+  height: 300px;
+  width: 50%;
+  padding: 20px;
+  box-sizing: border-box;
+  border: 10px solid gray;
+}
+.div25 {
+  background-color: lightpink;
+  height: 250px;
+  width: 50%;
+}
+.boxsizing img {
+  height: 300px;
+  width: 400px;
+  opacity: 0.5;
+}
+.boxsizing img:hover {
+  opacity: 1;
+}
+
+/* CSS for Box modeling */
+
+.boxmodel {
+  background-color: gray;
+}
+.hh1 {
+  border-left: 5px green dotted;
+  border-right: 5px blue dotted;
+  border-top: 5px red dotted;
+  border-bottom: 5px orange dotted;
+  width: 350px;
+}
+.hh2 {
+  border: 5px red dashed;
+  width: 350px;
+  border-radius: 10px;
+}
+.hh3 {
+  border: 5px blue solid;
+  width: 350px;
+  border-radius: 50px;
+}
+.box24 {
+  background-color: lightblue;
+  padding: 5px;
+  border: 5px green solid;
+  margin: 5px;
+  width: 400px;
+}
+.para24 {
+  margin-left: 14px;
+  background-color: black;
+  color: white;
+  display: inline;
+}
+.wdth {
+  width: 500px;
+  border: 5px purple solid;
+  margin-bottom: 5px;
+}
+.maxwdth {
+  border: 5px purple solid;
+  max-width: 500px;
+}
